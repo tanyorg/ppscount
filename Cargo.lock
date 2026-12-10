@@ -866,9 +866,9 @@ checksum = "c811ca4a8c853ef420abd8592ba53ddbbac90410fab6903b3e79972a631f7680"
 
 [[package]]
 name = "xsk-rs"
-version = "0.7.0"
+version = "0.11.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "964acfdda803c92ec548602e3e7e8e946d59513abf920e12a820f6a621193c06"
+checksum = "0527b5447bc96b6379383108a355100a1b3b65f3699838141932cd741684a71a"
 dependencies = [
  "bitflags 2.13.2",
  "cfg-if",
